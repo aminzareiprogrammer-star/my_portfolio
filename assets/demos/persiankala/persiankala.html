@@ -1,0 +1,959 @@
+
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>پرشین کالا | بازار دیجیتال آینده</title>
+<link href="css/main.css" rel="stylesheet"/>
+<style>
+</style>
+<link href="css/demo.css" rel="stylesheet"/></head>
+<body>
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+<div class="container topbar">
+<button aria-label="باز کردن منو" class="icon-btn burger" id="burgerBtn" inert="">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"></path>
+</svg>
+</button>
+<a class="brand" data-route="home" href="#">
+<span class="brand-name">
+                پرشین<b>کالا</b>
+<span class="brand-tag">
+                    بازار دیجیتال آینده
+                </span>
+</span>
+</a>
+<nav class="main-nav" id="mainNav">
+
+<a data-route="home" data-scroll="shop" href="#">
+                محصولات
+            </a>
+<a data-route="about" href="#" inert="">
+                درباره ما
+            </a>
+<a data-route="contact" href="#" inert="">
+                تماس با ما
+            </a>
+<a data-demo-route="orders" href="#orders">سفارش‌های من</a></nav>
+<div class="search-wrap">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="11" cy="11" r="7"></circle>
+<path d="m21 21-3.8-3.8" stroke-linecap="round"></path>
+</svg>
+<input id="searchInput" inert="" placeholder="جستجوی محصول، برند یا دسته‌بندی..." type="text"/>
+</div>
+<div class="header-actions">
+<button aria-label="تغییر تم" class="icon-btn" id="themeToggle" title="تغییر تم" type="button">
+<svg fill="none" id="themeIcon" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="4"></circle>
+<path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+</svg>
+</button>
+<!-- WISHLIST -->
+<button aria-label="علاقه‌مندی‌ها" class="icon-btn" id="wishlistBtn" inert="">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M12.1 21s-7.6-4.6-10-9.3C.5 8 2 4.5 5.6 4a5 5 0 0 1 6.5 2.7A5 5 0 0 1 18.6 4c3.6.5 5.1 4 3.5 7.7-2.4 4.7-10 9.3-10 9.3Z"></path>
+</svg>
+<span class="badge-count hide" id="wishBadge">
+                    0
+                </span>
+</button>
+<!-- CART -->
+<button aria-label="سبد خرید" class="icon-btn" id="cartBtn">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M3 4h2l2.4 12.4a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="10" cy="21" r="1.4"></circle>
+<circle cx="17" cy="21" r="1.4"></circle>
+</svg>
+<span class="badge-count hide" id="cartBadge">0</span>
+</button>
+<!-- ACCOUNT -->
+<button aria-label="ورود به حساب" class="icon-btn account-btn" id="accountBtn" title="ورود / ثبت‌نام" type="button">
+<!-- آیکون کاربر فعلی -->
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="12" cy="8" r="3.6"></circle>
+<path d="M4.5 20c1.6-3.6 4.6-5.4 7.5-5.4s5.9 1.8 7.5 5.4" stroke-linecap="round"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<!-- ============ MOBILE NAV ============ -->
+<div class="mobile-nav" id="mobileNav">
+
+<a data-route="home" data-scroll="shop" href="#">
+        محصولات
+    </a>
+<a data-route="about" href="#" inert="">
+        درباره ما
+    </a>
+<a data-route="contact" href="#" inert="">
+        تماس با ما
+    </a>
+</div>
+<!-- ============ HOME PAGE ============ -->
+<main id="page-home">
+<section class="hero container">
+<div class="hero-grid">
+<div>
+<span class="eyebrow">فروش ویژه پاییزی فعال است</span>
+<h1>خرید هوشمند در دل <span>بازار دیجیتال</span> آینده</h1>
+<p>هزاران کالای اورجینال، قیمت شفاف و ارسال سریع؛ پرشین کالا تجربه‌ی خریدی متفاوت از فروشگاه‌های آنلاین معمول ارائه می‌دهد.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" data-scroll="shop" href="#prod" inert="">مشاهده محصولات
+            <svg fill="none" height="16" stroke="currentColor" stroke-width="2.4" viewbox="0 0 24 24" width="16"><path d="M19 12H5M11 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+<a class="btn btn-ghost" data-route="about" href="#" inert="">آشنایی با پرشین کالا</a>
+</div>
+<div class="hero-stats">
+<div class="hero-stat"><b class="mono" id="statUsers">218K+</b><span>خریدار فعال</span></div>
+<div class="hero-stat"><b class="mono">32K+</b><span>کالای متنوع</span></div>
+<div class="hero-stat"><b class="mono">4.8</b><span>رضایت مشتریان</span></div>
+</div>
+<div class="deal-strip">
+<span class="lbl">⚡ پیشنهاد شگفت‌انگیز تا پایان زمان:</span>
+<div class="countdown" id="countdown">
+<div><span id="cdH">00</span><span>ساعت</span></div>
+<div><span id="cdM">00</span><span>دقیقه</span></div>
+<div><span id="cdS">00</span><span>ثانیه</span></div>
+</div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="orb"></div>
+<div class="orbit-card oc1"><span class="em">📱</span><div><b>گلکسی نوا S۲۴</b><span>۲۸٪ تخفیف</span></div></div>
+<div class="orbit-card oc2"><span class="em">🎧</span><div><b>هدفون بی‌سیم پالس</b><span>۱۲۴ بازدید لحظه‌ای</span></div></div>
+<div class="orbit-card oc3"><span class="em">⌚</span><div><b>ساعت هوشمند اوربیت</b><span>ارسال امروز</span></div></div>
+</div>
+</div>
+</section>
+<section class="container" style="margin:44px 0;">
+<div class="section-head">
+<div><h2 class="section-title">دسته‌بندی‌ها</h2><p class="section-sub">هرچی نیاز داری، یک کلیک تا اونجا فاصله داری</p></div>
+</div>
+<div class="cat-strip" id="catStrip"></div>
+</section>
+<section class="container" id="prod" style="margin:44px 0;">
+<div class="feature-row">
+<div class="feature-item">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M3 12h13l-4-4m4 4-4 4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M16 6h2.4a2 2 0 0 1 1.9 1.4L21 12v6h-2"></path></svg></div>
+<div><b>ارسال سریع ۲۴ ساعته</b><p>در تهران و کلانشهرها</p></div>
+</div>
+<div class="feature-item">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"></path></svg></div>
+<div><b>ضمانت اصالت کالا</b><p>۱۰۰٪ اورجینال</p></div>
+</div>
+<div class="feature-item">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="14" rx="2.5" width="20" x="2" y="6"></rect><path d="M2 10h20" stroke-linecap="round"></path></svg></div>
+<div><b>پرداخت امن آنلاین</b><p>درگاه معتبر بانکی</p></div>
+</div>
+<div class="feature-item">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9" stroke-linecap="round"></path><path d="M3 5v6h6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<div><b>هفت روز ضمانت بازگشت</b><p>بدون هیچ پرسشی</p></div>
+</div>
+</div>
+</section>
+<section class="container" id="shop" style="margin:56px 0;">
+<div class="section-head">
+<div><h2 class="section-title">فروشگاه پرشین کالا</h2><p class="section-sub">فیلتر کن، مقایسه کن، مطمئن بخر</p></div>
+</div>
+<div class="shop-layout">
+<aside class="filters">
+<h4>فیلترها <button id="clearFilters" inert="">پاک کردن</button></h4>
+<div class="filter-group">
+<p>محدوده قیمت (تومان)</p>
+<div class="range-row">
+<input id="priceRange" inert="" max="60000000" min="0" step="500000" type="range" value="60000000"/>
+<div class="range-vals"><span>۰</span><span id="priceRangeVal">تا ۶۰,۰۰۰,۰۰۰</span></div>
+</div>
+</div>
+<div class="filter-group">
+<p>برند</p>
+<div id="brandFilters"></div>
+</div>
+<div class="filter-group">
+<p>حداقل امتیاز</p>
+<div id="ratingFilters"></div>
+</div>
+<div class="filter-group">
+<p>وضعیت</p>
+<label class="chk-row"><input id="onlyDiscount" inert="" type="checkbox"/> فقط کالاهای تخفیف‌دار</label>
+</div>
+</aside>
+<div>
+<div class="shop-toolbar">
+<div class="result-count"><b id="resultCount">0</b> کالا یافت شد</div>
+<select class="sort-select" id="sortSelect" inert="">
+<option value="pop">پرفروش‌ترین</option>
+<option value="cheap">ارزان‌ترین</option>
+<option value="expensive">گران‌ترین</option>
+<option value="rating">بالاترین امتیاز</option>
+<option value="new">جدیدترین</option>
+</select>
+</div>
+<div class="product-grid" id="productGrid"><article class="pcard" data-product-id="1" data-product-price="32900000"><div class="pcard-media"><span aria-hidden="true">📱</span><div class="pcard-badges"><span class="tag tag-off">۱۵٪</span><span class="tag tag-new">جدید</span></div></div><div class="pcard-body"><span class="pcard-cat">Samsung · موبایل</span><div class="pcard-title">گوشی هوشمند نوا S24</div><div class="rating-row">★★★★★ <span>۴.۸</span></div><div class="price-row"><span class="price-now mono">۳۲,۹۰۰,۰۰۰</span><span class="price-old mono">۳۸,۹۰۰,۰۰۰</span><span class="price-unit">تومان</span></div><div class="pcard-actions"><button class="add-cart-btn" data-demo-add="1" type="button">افزودن به سبد</button></div></div></article><article class="pcard" data-product-id="2" data-product-price="4850000"><div class="pcard-media"><span aria-hidden="true">🎧</span><div class="pcard-badges"><span class="tag tag-off">۱۲٪</span></div></div><div class="pcard-body"><span class="pcard-cat">Sony · صوتی و تصویری</span><div class="pcard-title">هدفون بی‌سیم پالس</div><div class="rating-row">★★★★★ <span>۴.۶</span></div><div class="price-row"><span class="price-now mono">۴,۸۵۰,۰۰۰</span><span class="price-old mono">۵,۵۰۰,۰۰۰</span><span class="price-unit">تومان</span></div><div class="pcard-actions"><button class="add-cart-btn" data-demo-add="2" type="button">افزودن به سبد</button></div></div></article><article class="pcard" data-product-id="3" data-product-price="6200000"><div class="pcard-media"><span aria-hidden="true">⌚</span><div class="pcard-badges"><span class="tag tag-new">جدید</span></div></div><div class="pcard-body"><span class="pcard-cat">Xiaomi · ساعت هوشمند</span><div class="pcard-title">ساعت هوشمند اوربیت</div><div class="rating-row">★★★★★ <span>۴.۵</span></div><div class="price-row"><span class="price-now mono">۶,۲۰۰,۰۰۰</span><span class="price-unit">تومان</span></div><div class="pcard-actions"><button class="add-cart-btn" data-demo-add="3" type="button">افزودن به سبد</button></div></div></article>
+</div>
+<div class="load-more-wrap"><button class="btn btn-ghost" id="loadMoreBtn" inert="">نمایش کالاهای بیشتر</button></div>
+</div>
+</div>
+</section>
+<section class="container">
+<div class="newsletter">
+<div>
+<h3>عضو خبرنامه پرشین کالا شو ⚡</h3>
+<p>از تخفیف‌های ویژه، پیشنهادهای شگفت‌انگیز و محصولات جدید زودتر از همه باخبر شو.</p>
+</div>
+<form action="#" class="nl-form" id="nlForm" inert="" method="post">
+<input inert="" name="email" placeholder="ایمیل خود را وارد کنید" required="" type="email"/>
+<button class="btn btn-primary" inert="" type="submit">عضویت رایگان</button>
+</form>
+</div>
+</section>
+</main>
+<!-- ============ ABOUT PAGE ============ -->
+<main class="hide" id="page-about">
+<section class="page-hero container">
+<span class="eyebrow">داستان پرشین کالا</span>
+<h1>بازاری که با نگاه به آینده ساخته شده</h1>
+<p>ما معتقدیم خرید آنلاین باید سریع، شفاف و قابل‌اعتماد باشد؛ برای همین پرشین کالا را ساختیم — جایی که تکنولوژی و اعتماد کنار هم می‌نشینند.</p>
+</section>
+<section class="container">
+<div class="stats-band">
+<div class="stat-card"><b class="counter" data-target="2019">0</b><span>سال تأسیس</span></div>
+<div class="stat-card"><b class="counter" data-target="218">0</b><span>هزار مشتری فعال</span></div>
+<div class="stat-card"><b class="counter" data-target="32">0</b><span>هزار کالای متنوع</span></div>
+<div class="stat-card"><b class="counter" data-target="97">0</b><span>درصد رضایت خرید</span></div>
+</div>
+</section>
+<section class="container">
+<div class="about-split">
+<div class="about-visual">🛰️</div>
+<div>
+<h2>از یک ایده کوچک تا بزرگ‌ترین بازار دیجیتال</h2>
+<p>پرشین کالا کار خودش را با یک تیم پنج‌نفره و انبار کوچکی در تهران آغاز کرد. امروز، با شبکه‌ای از تأمین‌کنندگان معتبر و انبارهای هوشمند در سراسر کشور، محصولات را در کوتاه‌ترین زمان به دست شما می‌رسانیم.</p>
+<p>تمرکز اصلی ما همیشه روی سه چیز بوده: اصالت کالا، شفافیت قیمت و تجربه‌ی کاربری بدون دردسر. این سه اصل، پایه‌ی هر تصمیمی است که در پرشین کالا می‌گیریم.</p>
+</div>
+</div>
+</section>
+<section class="container">
+<div class="section-head"><div><h2 class="section-title">ارزش‌های ما</h2></div></div>
+<div class="values-grid">
+<div class="value-card">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"></path></svg></div>
+<b>اعتماد</b><p>هر کالا پیش از ارسال از نظر اصالت و سلامت بررسی می‌شود.</p>
+</div>
+<div class="value-card">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M13 2 3 14h8l-1 8 11-14h-8l1-6Z" stroke-linejoin="round"></path></svg></div>
+<b>سرعت</b><p>از سفارش تا درب منزل، در کوتاه‌ترین زمان ممکن.</p>
+</div>
+<div class="value-card">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.2 2" stroke-linecap="round"></path></svg></div>
+<b>شفافیت</b><p>قیمت‌گذاری روشن، بدون هزینه‌های پنهان.</p>
+</div>
+<div class="value-card">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M20.8 4.6a5 5 0 0 0-7.1 0L12 6.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 20.4l8.8-8.7a5 5 0 0 0 0-7.1Z"></path></svg></div>
+<b>مشتری‌مداری</b><p>پشتیبانی واقعی از انسان‌های واقعی، هر روز هفته.</p>
+</div>
+</div>
+</section>
+<section class="container">
+<div class="section-head"><div><h2 class="section-title">مسیر رشد پرشین کالا</h2></div></div>
+<div class="timeline">
+<div class="tl-item" data-n="1"><span class="yr">۱۳۹۸</span><b>راه‌اندازی پرشین کالا</b><p>شروع فعالیت با ۲۰۰ محصول در دسته‌ی لوازم دیجیتال.</p></div>
+<div class="tl-item" data-n="2"><span class="yr">۱۴۰۰</span><b>ورود به بازار پوشاک و خانه</b><p>گسترش دسته‌بندی‌ها به بیش از ۱۰ حوزه مختلف.</p></div>
+<div class="tl-item" data-n="3"><span class="yr">۱۴۰۲</span><b>راه‌اندازی انبارهای هوشمند</b><p>کاهش زمان ارسال به کمتر از ۲۴ ساعت در کلانشهرها.</p></div>
+<div class="tl-item" data-n="4"><span class="yr">۱۴۰۴</span><b>عبور از مرز ۲۰۰ هزار مشتری</b><p>تبدیل شدن به یکی از پرمراجعه‌ترین بازارهای دیجیتال کشور.</p></div>
+</div>
+</section>
+<section class="container">
+<div class="section-head"><div><h2 class="section-title">تیم رهبری</h2></div></div>
+<div class="team-grid">
+<div class="team-card"><div class="avatar">🧑‍💼</div><b>سارا محمودی</b><span>مدیرعامل و بنیان‌گذار</span></div>
+<div class="team-card"><div class="avatar">🧑‍💻</div><b>آرش کریمی</b><span>مدیر فنی و محصول</span></div>
+<div class="team-card"><div class="avatar">👩‍🔧</div><b>نگین رضایی</b><span>مدیر عملیات و لجستیک</span></div>
+</div>
+</section>
+</main>
+<!-- ============ CONTACT PAGE ============ -->
+<main class="hide" id="page-contact">
+<section class="page-hero container">
+<span class="eyebrow">در تماس باشیم</span>
+<h1>سوالی داری؟ خوشحال می‌شیم کمک کنیم</h1>
+<p>تیم پشتیبانی پرشین کالا هر روز هفته، از ساعت ۸ صبح تا ۱۲ شب، آماده‌ی پاسخگویی به شماست.</p>
+</section>
+<section class="container">
+<div class="contact-cards">
+<div class="contact-card">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1.1.4 2.2.7 3.2a2 2 0 0 1-.5 2.1L8 10.3a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c1 .4 2.1.6 3.2.7a2 2 0 0 1 1.4 2.7Z"></path></svg></div>
+<b>تماس تلفنی</b><span dir="ltr">021-9107-4420</span>
+</div>
+<div class="contact-card">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="16" rx="2.5" width="20" x="2" y="4"></rect><path d="m2 6 10 7L22 6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+<b>ایمیل پشتیبانی</b><span dir="ltr">support@neokala.ir</span>
+</div>
+<div class="contact-card">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 21s7-6.3 7-11.5A7 7 0 0 0 5 9.5C5 14.7 12 21 12 21Z"></path><circle cx="12" cy="9.5" r="2.4"></circle></svg></div>
+<b>دفتر مرکزی</b><span>تهران، خیابان ولیعصر، برج پرشین کالا</span>
+</div>
+<div class="contact-card">
+<div class="ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.2 2" stroke-linecap="round"></path></svg></div>
+<b>ساعات پاسخگویی</b><span>همه‌روزه ۸ تا ۲۴</span>
+</div>
+</div>
+<div class="contact-layout">
+<div class="contact-form-wrap">
+<h3>پیام خود را برای ما بفرستید</h3>
+<p>فرم زیر را پر کنید، تیم پشتیبانی حداکثر تا ۲۴ ساعت آینده پاسخ می‌دهد.</p>
+<form action="#" id="contactForm" inert="" method="post" novalidate="">
+<div class="form-grid">
+<div class="field" id="f-name">
+<label>نام و نام‌خانوادگی</label>
+<input inert="" name="name" type="text"/>
+<span class="err">لطفاً نام خود را وارد کنید</span>
+</div>
+<div class="field" id="f-email">
+<label>ایمیل</label>
+<input dir="ltr" inert="" name="email" type="email"/>
+<span class="err">ایمیل معتبر وارد کنید</span>
+</div>
+</div>
+<div class="field full" id="f-subject">
+<label>موضوع</label>
+<input inert="" name="subject" placeholder="مثلاً: پیگیری سفارش" type="text"/>
+<span class="err">موضوع پیام را بنویسید</span>
+</div>
+<div class="field full" id="f-message">
+<label>پیام شما</label>
+<textarea inert="" name="message" placeholder="پیام خود را اینجا بنویسید..."></textarea>
+<span class="err">پیام نباید خالی باشد</span>
+</div>
+<button class="btn btn-primary" inert="" style="width:100%;" type="submit">
+            ارسال پیام
+            <svg fill="none" height="15" stroke="currentColor" stroke-width="2.4" viewbox="0 0 24 24" width="15"><path d="m3 11 18-8-8 18-2.5-7.5L3 11Z" stroke-linejoin="round"></path></svg>
+</button>
+</form>
+</div>
+<div class="map-box">
+<div class="map-pin"><svg fill="currentColor" viewbox="0 0 24 24"><circle cx="12" cy="12" r="6"></circle></svg></div>
+<b>دفتر مرکزی پرشین کالا</b>
+<span>تهران، خیابان ولیعصر، برج پرشین کالا، طبقه ۱۲</span>
+</div>
+</div>
+<div class="section-head"><div><h2 class="section-title">سوالات متداول</h2></div></div>
+<div class="faq-list" id="faqList"></div>
+</section>
+</main>
+<!-- ============ FOOTER ============ -->
+<main class="hide demo-page" id="page-register">
+<section class="container demo-page-wrap">
+<div class="demo-page-heading"><span class="eyebrow">حساب کاربری</span><h1 class="section-title">ساخت حساب کاربری</h1><p class="section-sub">برای تجربه خرید بهتر در پرشین کالا ثبت‌نام کن.</p></div>
+<div class="demo-form-card">
+<div class="demo-form-brand"><span class="auth-brand-mark">ن</span><div><strong>پرشین کالا</strong><small>بازار دیجیتال آینده</small></div></div>
+<form class="demo-form" id="demoRegisterForm">
+<div class="demo-field"><label for="regName">نام</label><input autocomplete="given-name" id="regName" name="name" placeholder="نام شما" required=""/></div>
+<div class="demo-field"><label for="regFamily">نام خانوادگی</label><input autocomplete="family-name" id="regFamily" name="family" placeholder="نام خانوادگی" required=""/></div>
+<div class="demo-field demo-field-full"><label for="regEmail">ایمیل</label><input autocomplete="email" id="regEmail" name="email" placeholder="example@email.com" required="" type="email"/></div>
+<div class="demo-field demo-field-full"><label for="regPhone">شماره موبایل</label><input autocomplete="tel" id="regPhone" inputmode="tel" name="phone" pattern="09[0-9]{9}" placeholder="09xxxxxxxxx" required=""/></div>
+<div class="demo-field demo-field-full"><label for="regPassword">رمز عبور</label><input id="regPassword" minlength="6" name="password" placeholder="حداقل ۶ کاراکتر" required="" type="password"/></div>
+<label class="demo-check demo-field-full"><input required="" type="checkbox"/> قوانین و مقررات پرشین کالا را می‌پذیرم.</label>
+<button class="btn btn-primary demo-submit demo-field-full" type="submit">ایجاد حساب کاربری</button>
+<p aria-live="polite" class="demo-message demo-field-full" id="registerMessage"></p>
+</form>
+<p class="demo-local-note">این فرم در نسخه نمایشی است و اطلاعات به سرور ارسال نمی‌شود.</p>
+</div>
+</section>
+</main><main class="hide demo-page" id="page-cart">
+<section class="container demo-page-wrap">
+<div class="demo-page-heading"><span class="eyebrow">خرید شما</span><h1 class="section-title">سبد خرید</h1><p class="section-sub">محصولات انتخاب‌شده را بررسی و تعدادشان را مدیریت کن.</p></div>
+<div class="demo-cart-layout">
+<section class="demo-panel"><div aria-live="polite" id="demoCartItems"></div></section>
+<aside class="demo-panel demo-summary"><h2>خلاصه سبد خرید</h2><div class="demo-summary-row"><span>تعداد کالا</span><strong id="demoCartCount">۰</strong></div><div class="demo-summary-row"><span>جمع کل</span><strong id="demoCartTotal">۰ تومان</strong></div><p class="demo-muted">هزینه ارسال در مرحله ثبت سفارش مشخص می‌شود.</p><button class="btn btn-primary demo-submit" id="goCheckout" type="button">ادامه و ثبت سفارش</button><button class="btn btn-ghost demo-submit" data-demo-route="home" type="button">بازگشت به فروشگاه</button></aside>
+</div>
+</section>
+</main><main class="hide demo-page" id="page-checkout">
+<section class="container demo-page-wrap">
+<div class="demo-page-heading"><span class="eyebrow">مرحله پایانی خرید</span><h1 class="section-title">ثبت سفارش</h1><p class="section-sub">اطلاعات تحویل سفارش را وارد کن.</p></div>
+<div class="demo-checkout-layout">
+<form class="demo-panel demo-form" id="demoCheckoutForm">
+<h2 class="demo-form-title">اطلاعات گیرنده و ارسال</h2>
+<div class="demo-field"><label for="shipName">نام و نام خانوادگی</label><input id="shipName" placeholder="نام گیرنده" required=""/></div>
+<div class="demo-field"><label for="shipPhone">شماره تماس</label><input id="shipPhone" inputmode="tel" pattern="09[0-9]{9}" placeholder="09xxxxxxxxx" required=""/></div>
+<div class="demo-field demo-field-full"><label for="shipProvince">استان و شهر</label><input id="shipProvince" placeholder="مثلاً اصفهان، اصفهان" required=""/></div>
+<div class="demo-field demo-field-full"><label for="shipAddress">نشانی کامل</label><textarea id="shipAddress" placeholder="خیابان، کوچه، پلاک و واحد" required="" rows="3"></textarea></div>
+<div class="demo-field demo-field-full"><label for="shipPostal">کد پستی</label><input id="shipPostal" inputmode="numeric" minlength="5" placeholder="کد پستی"/></div>
+<div class="demo-field demo-field-full"><label>روش پرداخت</label><label class="demo-radio"><input checked="" name="payment" type="radio" value="درگاه پرداخت آنلاین"/> پرداخت آنلاین (نمایشی)</label><label class="demo-radio"><input name="payment" type="radio" value="پرداخت در محل"/> پرداخت در محل (نمایشی)</label></div>
+<button class="btn btn-primary demo-submit demo-field-full" type="submit">ثبت نهایی سفارش</button>
+<p aria-live="polite" class="demo-message demo-field-full" id="checkoutMessage"></p>
+</form>
+<aside class="demo-panel demo-summary"><h2>سفارش شما</h2><div id="checkoutItems"></div><div class="demo-summary-row"><span>جمع کالاها</span><strong id="checkoutTotal">۰ تومان</strong></div><div class="demo-summary-row"><span>هزینه ارسال</span><strong>رایگان</strong></div><div class="demo-summary-row demo-grand-total"><span>مبلغ قابل پرداخت</span><strong id="checkoutGrand">۰ تومان</strong></div></aside>
+</div>
+</section>
+</main><main class="hide demo-page" id="page-orders">
+<section class="container demo-page-wrap">
+<div class="demo-page-heading"><span class="eyebrow">حساب کاربری</span><h1 class="section-title">سفارش‌های من</h1><p class="section-sub">وضعیت سفارش‌هایی که در این دموی نمایشی ثبت کرده‌ای.</p></div>
+<div aria-live="polite" class="demo-orders-list" id="demoOrdersList"></div>
+<button class="btn btn-ghost" data-demo-route="home" type="button">بازگشت به فروشگاه</button>
+</section>
+</main><footer>
+<div class="container footer-grid">
+<div class="footer-col">
+<div class="brand">
+<span class="brand-mark">
+                    ن
+                </span>
+<span class="brand-name">
+                    پرشین<b>کالا</b>
+</span>
+</div>
+<p>
+                بازار دیجیتالی برای خریدی مطمئن، سریع و بدون دردسر.
+                هزاران کالای اورجینال، یک کلیک با تو فاصله دارد.
+            </p>
+<div class="social-row">
+<a aria-label="اینستاگرام" class="icon-btn" href="#" inert="" rel="noopener noreferrer" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<rect height="18" rx="5" width="18" x="3" y="3"></rect>
+<circle cx="12" cy="12" r="4"></circle>
+<circle cx="17.5" cy="6.5" r="1"></circle>
+</svg>
+</a>
+<a aria-label="تلگرام" class="icon-btn" href="#" inert="" rel="noopener noreferrer" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="m22 3-20 8 6 2 2 6 3-4 6 3Z" stroke-linejoin="round"></path>
+</svg>
+</a>
+<a aria-label="واتساپ" class="icon-btn" href="#" inert="" rel="noopener noreferrer" target="_blank">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M4 20l1.4-4.2A8 8 0 1 1 9 18.6L4 20Z" stroke-linejoin="round"></path>
+</svg>
+</a>
+</div>
+<div class="pay-row">
+<span class="pay-chip">
+                    شتاب
+                </span>
+<span class="pay-chip">
+                    ملی
+                </span>
+<span class="pay-chip">
+                    سامان
+                </span>
+<span class="pay-chip">
+                    زرین‌پال
+                </span>
+</div>
+</div>
+<div class="footer-col">
+<h5>
+                فروشگاه
+            </h5>
+<ul>
+<li>
+<a href="/#shop" inert="">
+                        همه محصولات
+                    </a>
+</li>
+<li>
+<a href="/?discount=1#shop" inert="">
+                        پیشنهادهای شگفت‌انگیز
+                    </a>
+</li>
+<li>
+<a href="/?sort=popular#shop" inert="">کالاهای پرفروش</a>
+</li>
+<li>
+<a href="/?sort=new#shop" inert="">جدیدترین‌ها</a>
+</li>
+</ul>
+</div>
+<div class="footer-col">
+<h5>
+                درباره پرشین کالا
+            </h5>
+<ul>
+<li>
+<a href="/?page=about" inert="">
+                        داستان ما
+                    </a>
+</li>
+<li>
+<a href="/?page=contact" inert="">
+                        تماس با ما
+                    </a>
+</li>
+<li>
+<a href="/pages/careers/" inert="">فرصت‌های شغلی</a>
+</li>
+<li>
+<a href="/pages/terms/" inert="">قوانین و مقررات</a>
+</li>
+</ul>
+</div>
+<div class="footer-col">
+<h5>
+                خدمات مشتریان
+            </h5>
+<ul>
+<li>
+<a href="#" inert="">پیگیری سفارش</a>
+</li>
+<li>
+<a href="/pages/returns/" inert="">راهنمای بازگشت کالا</a>
+</li>
+<li>
+<a href="/?page=contact" inert="">
+                        پرسش‌های متداول
+                    </a>
+</li>
+<li>
+<a href="/pages/privacy/" inert="">حریم خصوصی</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="container footer-bottom">
+<span>
+            © ۱۴۰۴ پرشین کالا — تمامی حقوق محفوظ است.
+        </span>
+<span>
+            ساخته‌شده با 💙 برای خریداران آینده‌نگر
+        </span>
+</div>
+</footer>
+<!-- ============ DRAWERS / MODALS ============ -->
+<div class="overlay" id="overlay"></div>
+<!-- CART DRAWER -->
+<div class="drawer" id="cartDrawer">
+<div class="drawer-head">
+<h3>
+            سبد خرید
+        </h3>
+<a class="btn btn-ghost" href="#" inert="" style="margin-right:auto;">صفحه کامل سبد</a>
+<button class="icon-btn" id="closeCart" inert="">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M6 6l12 12M18 6 6 18" stroke-linecap="round"></path>
+</svg>
+</button>
+</div>
+<div class="drawer-body" id="cartBody"></div>
+<div class="drawer-foot" id="cartFoot"></div>
+</div>
+<!-- WISHLIST DRAWER -->
+<div class="drawer" id="wishDrawer">
+<div class="drawer-head">
+<h3>
+            علاقه‌مندی‌ها
+        </h3>
+<button class="icon-btn" id="closeWish" inert="">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M6 6l12 12M18 6 6 18" stroke-linecap="round"></path>
+</svg>
+</button>
+</div>
+<div class="drawer-body" id="wishBody"></div>
+</div>
+<!-- QUICK VIEW -->
+<div class="modal-overlay" id="qvOverlay">
+<div class="modal-box" id="qvBox"></div>
+</div>
+<!-- TOAST -->
+<div class="toast-wrap" id="toastWrap"></div>
+<!-- ================= AUTH MODAL ================= -->
+<div class="auth-overlay" id="authOverlay">
+<div class="auth-modal">
+<!-- CLOSE -->
+<button aria-label="بستن" class="auth-close" id="authClose" inert="">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M6 6l12 12M18 6 6 18" stroke-linecap="round"></path>
+</svg>
+</button>
+<!-- AUTH BRAND -->
+<div class="auth-brand">
+<span class="auth-brand-mark">
+                ن
+            </span>
+<div>
+<strong>
+                    پرشین کالا
+                </strong>
+<span>
+                    بازار دیجیتال آینده
+                </span>
+</div>
+</div>
+<!-- ================= LOGIN ================= -->
+<div class="auth-panel" id="loginPanel">
+<div class="auth-heading">
+<h2>خوش برگشتی 👋</h2>
+<p>برای ورود به حساب خود اطلاعاتت را وارد کن.</p>
+</div>
+<form action="#" class="auth-form" id="loginForm" inert="" method="post">
+<div class="auth-alert auth-alert--error" role="alert">
+<span aria-hidden="true" class="auth-alert__icon">!</span>
+<div class="auth-alert__content">
+<p></p>
+</div>
+</div>
+<!-- IDENTITY -->
+<div class="auth-field">
+<label for="loginIdentity">ایمیل یا شماره موبایل</label>
+<div class="auth-input">
+<input autocomplete="username" id="loginIdentity" inert="" name="identity" placeholder="ایمیل یا شماره موبایل" required="" type="text" value=""/>
+</div>
+<div class="auth-field-error" role="alert">
+<p></p>
+</div>
+</div>
+<!-- PASSWORD -->
+<div class="auth-field">
+<label for="loginPassword">رمز عبور</label>
+<div class="auth-input">
+<input autocomplete="current-password" id="loginPassword" inert="" name="password" placeholder="رمز عبور" required="" type="password"/>
+<button aria-label="نمایش رمز" class="password-toggle" data-target="loginPassword" inert="" type="button">
+                    👁
+                </button>
+</div>
+<div class="auth-field-error" role="alert">
+<p></p>
+</div>
+</div>
+<button class="auth-submit" inert="" type="submit">
+            ورود به حساب
+        </button>
+</form>
+<div class="auth-switch">
+        حساب کاربری ندارید؟
+        <button id="showRegister" inert="" type="button">
+            ثبت‌نام کنید
+        </button>
+</div>
+</div>
+<!-- ================= REGISTER ================= -->
+<div class="auth-panel hidden" id="registerPanel">
+<!-- STEP 1 : PHONE -->
+<div id="phoneStep">
+<div class="auth-field-error" id="phoneError" role="alert" style="display: none;">
+<p>لطفاً یک شماره موبایل صحیح وارد کنید؛ مثال: 09123456789</p>
+</div>
+</div>
+<div class="auth-heading">
+<h2>ثبت‌نام 🚀</h2>
+<p>برای شروع شماره موبایلت را وارد کن.</p>
+</div>
+<div class="auth-field">
+<label for="phoneInput">شماره موبایل</label>
+<div class="auth-input">
+<input autocomplete="tel" id="phoneInput" inert="" inputmode="numeric" maxlength="11" placeholder="09123456789" type="tel"/>
+</div>
+<div class="auth-field-error" id="phoneError" role="alert" style="display:none;"></div>
+</div>
+<button class="auth-submit" id="sendCodeBtn" inert="" type="button">
+            دریافت کد
+        </button>
+</div>
+<!-- STEP 2 : OTP -->
+<div id="otpStep" style="display:none;">
+<div class="auth-heading">
+<h2>تأیید شماره 📱</h2>
+<p>کد پیامکی ارسال‌شده را وارد کن.</p>
+</div>
+<div class="auth-field">
+<label for="otpInput">کد پیامکی</label>
+<div class="auth-input">
+<input autocomplete="one-time-code" id="otpInput" inert="" inputmode="numeric" maxlength="5" placeholder="کد ۵ رقمی" type="text"/>
+</div>
+<div class="auth-field-error" id="otpError" role="alert" style="display:none;"></div>
+</div>
+<div class="otp-timer">
+            ارسال مجدد تا
+            <span id="timer">02:00</span>
+</div>
+<button class="auth-submit" id="verifyOtpBtn" inert="" type="button">
+            تأیید کد
+        </button>
+<button class="auth-submit" disabled="" id="resendBtn" inert="" type="button">
+            ارسال مجدد
+        </button>
+</div>
+<!-- STEP 3 : COMPLETE REGISTER -->
+<div id="completeRegisterStep" style="display:none;">
+<div class="auth-heading">
+<h2>حساب جدید بساز 🚀</h2>
+<p>اطلاعات حساب خودت را کامل کن.</p>
+</div>
+<form class="auth-form" id="registerForm" inert="" method="post">
+<div class="auth-alert auth-alert--error" role="alert">
+<span aria-hidden="true" class="auth-alert__icon">!</span>
+<div class="auth-alert__content">
+<p></p>
+</div>
+</div>
+<!-- NAME -->
+<div class="auth-row">
+<div class="auth-field">
+<label for="registerFirstName">نام</label>
+<div class="auth-input">
+<input autocomplete="given-name" id="registerFirstName" inert="" name="first_name" placeholder="نام" required="" type="text"/>
+</div>
+<div class="auth-field-error" role="alert">
+<p></p>
+</div>
+</div>
+<div class="auth-field">
+<label for="registerLastName">نام خانوادگی</label>
+<div class="auth-input">
+<input autocomplete="family-name" id="registerLastName" inert="" name="last_name" placeholder="نام خانوادگی" required="" type="text"/>
+</div>
+<div class="auth-field-error" role="alert">
+<p></p>
+</div>
+</div>
+</div>
+<!-- EMAIL -->
+<div class="auth-field">
+<label for="registerEmail">ایمیل</label>
+<div class="auth-input">
+<input autocomplete="email" id="registerEmail" inert="" name="email" placeholder="example@email.com" required="" type="email"/>
+</div>
+<div class="auth-field-error" role="alert">
+<p></p>
+</div>
+</div>
+<!-- PHONE -->
+<div class="auth-field">
+<label for="registerPhone">شماره موبایل</label>
+<div class="auth-input phone-input">
+<span class="phone-prefix">+98</span>
+<input id="registerPhone" inert="" name="phone" readonly="" required="" type="tel"/>
+</div>
+<div class="auth-field-error" role="alert">
+<p></p>
+</div>
+</div>
+<!-- PASSWORD -->
+<div class="auth-field">
+<label for="registerPassword">رمز عبور</label>
+<div class="auth-input">
+<input autocomplete="new-password" id="registerPassword" inert="" minlength="8" name="password" placeholder="حداقل ۸ کاراکتر" required="" type="password"/>
+<button aria-label="نمایش رمز" class="password-toggle" data-target="registerPassword" inert="" type="button">
+                        👁
+                    </button>
+</div>
+<div class="auth-field-error" role="alert">
+<p></p>
+</div>
+</div>
+<!-- TERMS -->
+<label class="terms-check">
+<input inert="" name="terms" required="" type="checkbox"/>
+<span></span>
+                قوانین و مقررات پرشین کالا را می‌پذیرم.
+            </label>
+<div class="auth-field-error" role="alert">
+<p></p>
+</div>
+<!-- SUBMIT -->
+<button class="auth-submit" inert="" type="submit">
+                ساخت حساب کاربری
+            </button>
+</form>
+<div class="auth-switch">
+            قبلاً حساب ساخته‌اید؟
+            <button id="showLogin" inert="" type="button">
+                وارد شوید
+            </button>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ================= ACCOUNT MODAL ================= -->
+<div class="account-overlay" id="accountOverlay">
+<div class="account-modal">
+<!-- CLOSE -->
+<button class="account-close" id="accountClose" inert="">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M6 6l12 12M18 6 6 18" stroke-linecap="round"></path>
+</svg>
+</button>
+<!-- ACCOUNT TOP -->
+<div class="account-top">
+<div class="account-avatar">
+                
+        ک
+    
+
+    ک
+
+            </div>
+<div class="account-user">
+<h2>
+                    
+        کاربر پرشین وکالا
+    
+
+    کاربر پرشین وکالا
+
+                </h2>
+<p>
+    
+            اطلاعات تماس ثبت نشده
+        
+    
+        برای مشاهده اطلاعات وارد شوید
+    
+</p>
+<span class="account-status">
+<i></i>
+
+                    حساب فعال
+
+                </span>
+</div>
+</div>
+<!-- STATS -->
+<div class="account-stats">
+<div class="account-stat">
+<span class="stat-icon">
+                    🛒
+                </span>
+<strong></strong>
+<small>
+                    تعداد سفارش‌ها
+                </small>
+</div>
+<div class="account-stat">
+<span class="stat-icon">
+                    ❤️
+                </span>
+<strong></strong>
+<small>
+                    علاقه‌مندی‌ها
+                </small>
+</div>
+<div class="account-stat">
+<span class="stat-icon">💳</span>
+<strong></strong>
+<small>تعداد پرداخت‌ها</small>
+</div>
+<div class="account-stat">
+<span class="stat-icon">🔔</span>
+<strong></strong>
+<small>تعداد اعلان‌ها</small>
+</div>
+</div>
+<!-- ACCOUNT INFO -->
+<div class="account-info">
+<div class="account-info-title">
+<h3>
+                    اطلاعات حساب
+                </h3>
+<span>
+                    ACCOUNT
+                </span>
+</div>
+<div class="info-list">
+<div class="info-item">
+<span class="info-icon">
+                        📅
+                    </span>
+<div>
+<small>
+                            تاریخ ساخت حساب
+                        </small>
+<strong>
+</strong>
+</div>
+</div>
+<div class="info-item">
+<span class="info-icon">
+                        📱
+                    </span>
+<div>
+<small>
+                            شماره موبایل
+                        </small>
+<strong>
+                            
+                                
+                            
+                                ثبت نشده
+                            
+                        </strong>
+</div>
+</div>
+<div class="info-item">
+<span class="info-icon">
+                        ✉️
+                    </span>
+<div>
+<small>
+                            ایمیل
+                        </small>
+<strong id="accountInfoEmail">
+</strong>
+</div>
+</div>
+<div class="info-item">
+<span class="info-icon">
+                        💳
+                    </span>
+<div>
+<small>
+                            اعتبار حساب
+                        </small>
+<strong>بدون اعتبار ثبت‌شده</strong>
+</div>
+</div>
+</div>
+</div>
+<!-- ACCOUNT ACTIONS -->
+<div class="account-actions">
+<button class="account-action primary" id="openProfileEditModal" inert="" type="button"><span>⚙️</span>ویرایش اطلاعات</button>
+<a class="account-action" href="#" inert=""><span>📦</span>سفارش‌های من</a>
+<a class="account-action" href="#" inert=""><span>💳</span>پرداخت‌های من</a>
+<a class="account-action" href="#" inert=""><span>🚚</span>پیگیری مرسوله‌ها</a>
+<a class="account-action" href="#" inert=""><span>❤️</span>علاقه‌مندی‌ها</a>
+<a class="account-action" href="#" inert=""><span>🔔</span>اعلان‌های من</a>
+<form action="#" class="account-action danger" inert="" method="post">
+<button inert="" type="submit">
+
+                    خروج از حساب
+                </button>
+</form>
+</div>
+</div>
+</div>
+<!-- ================= PROFILE EDIT MODAL ================= -->
+<div class="account-overlay" hidden="" id="profileEditOverlay" style="display:none;">
+<div aria-labelledby="profileEditTitle" aria-modal="true" class="account-modal" role="dialog">
+<button aria-label="بستن" class="account-close" id="profileEditClose" inert="" type="button">✕</button>
+<h2 id="profileEditTitle">ویرایش اطلاعات حساب</h2>
+<form action="#" class="profile-edit-form" id="profileEditForm" inert="" method="post">
+<div class="profile-edit-field">
+<label for="profileFullName">نام و نام خانوادگی</label>
+<input id="profileFullName" inert="" maxlength="60" name="full_name" placeholder="نام و نام خانوادگی خود را وارد کنید" required="" type="text" value=""/>
+</div>
+<div class="profile-edit-field">
+<label for="profileEmail">ایمیل</label>
+<input id="profileEmail" inert="" name="email" placeholder="example@email.com" type="email" value=""/>
+</div>
+<div class="profile-edit-field">
+<label for="profilePhone">شماره موبایل</label>
+<input id="profilePhone" inert="" readonly="" type="tel" value=""/>
+<small>برای تغییر شماره موبایل باید تأیید پیامکی انجام شود.</small>
+</div>
+<p aria-live="polite" class="profile-edit-error" id="profileEditError" role="alert"></p>
+<button class="btn btn-primary profile-edit-submit" inert="" type="submit">
+        ذخیره تغییرات
+    </button>
+</form>
+</div>
+</div>
+<!-- ================= JAVASCRIPT ================= -->
+<script defer="True" src="js/demo.js"></script></body>
+</html>

@@ -1,0 +1,596 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نوشتار | جایی برای نوشتن و خواندن داستان‌های واقعی</title>
+<style>@font-face{font-family:Vazirmatn;src:url('../../fonts/vazirmatn/Vazirmatn[wght].woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}body{font-family:Vazirmatn,Tahoma,sans-serif}</style>
+<link rel="stylesheet" href="css/css.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="logo" onclick="scrollToSection('hero')">نوشتار</div>
+    <ul class="nav-links">
+            <li><a href="#" onclick="scrollToSection('add-article')">خانه</a></li>
+      <li><a href="#" onclick="scrollToSection('articles')">مقالات</a></li>
+      <li><a href="#" onclick="scrollToSection('about')">درباره ما</a></li>
+      <li><a href="#" onclick="scrollToSection('contact')">تماس با ما</a></li>
+    </ul>
+<div class="nav-btns">
+    
+      <button class="btn-login" style="flex:1" onclick="openModal('login');toggleMobile()">ورود</button>
+      <button class="btn-register" onclick="openModal('register')">ثبت‌نام</button>
+      
+
+    </div>
+    <div class="hamburger" onclick="toggleMobile()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#" onclick="scrollToSection('articles');toggleMobile()">📰 مقالات</a>
+  <a href="#" onclick="scrollToSection('add-article');toggleMobile()">✏️ نوشتن مقاله</a>
+  <a href="#" onclick="scrollToSection('about');toggleMobile()">👥 درباره ما</a>
+  <a href="#" onclick="scrollToSection('contact');toggleMobile()">📞 تماس</a>
+  <div class="mobile-menu-btns">
+      
+      <button class="btn-login" style="flex:1" onclick="openModal('login');toggleMobile()">ورود</button>
+      
+    <button class="btn-register" style="flex:1" onclick="openModal('register');toggleMobile()">ثبت‌نام</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-orb orb-1"></div>
+  <div class="hero-orb orb-2"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span class="dot"></span> جدیدترین مقالات منتشر شد</div>
+      <h1 class="hero-title">جایی برای <span>نوشتن</span> و خواندن داستان‌های واقعی</h1>
+      <p class="hero-desc"> نوشتار پلتفرمی است برای نویسندگان ایرانی که می‌خواهند ایده‌هایشان را با جهان به اشتراک بگذارند. بنویسید، منتشر کنید، الهام بگیرید.  </p>
+      <div class="hero-actions">
+
+          <a href="##articles" class="btn-primary">
+              🔥آخرین مقالات
+          </a>
+          <a href="##add-article" class="btn-ghost">
+    شروع به نوشتن ←
+</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">۱۲<span>K</span></div><div class="stat-label">نویسنده فعال</div></div>
+        <div class="stat"><div class="stat-num">۴۸<span>K</span></div><div class="stat-label">مقاله منتشر شده</div></div>
+        <div class="stat"><div class="stat-num">۲<span>M</span></div><div class="stat-label">خواننده ماهانه</div></div>
+      </div>
+    </div>
+  <div class="hero-visual">
+    <div class="hero-card-stack">
+
+        <div class="h-card h-card-1"><div class="h-card-inner"><div class="h-card-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><div class="h-card-tag">🔥 داغ</div><div class="h-card-title">روایت‌هایی از زندگی روزمره</div><div class="h-card-meta">تیم نوشتار · ۸ دقیقه مطالعه</div></div></div><div class="h-card h-card-2"><div class="h-card-inner"><div class="h-card-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><div class="h-card-tag">✍️ منتخب</div><div class="h-card-title">هنر دیدن جهان از زاویه‌ای تازه</div><div class="h-card-meta">سردبیر نوشتار · ۶ دقیقه مطالعه</div></div></div><div class="h-card h-card-3"><div class="h-card-inner"><div class="h-card-dots"><span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span></div><div class="h-card-tag">📚 تازه</div><div class="h-card-title">چرا باید بیشتر بنویسیم؟</div><div class="h-card-meta">نوشتار · ۵ دقیقه مطالعه</div></div></div>
+
+    </div>
+</div>
+
+</section>
+</header>
+
+
+
+
+
+
+<!-- ADD ARTICLE -->
+<section class="section" id="add-article">
+
+    <div class="section-inner">
+
+        <div class="section-tag reveal">
+            بنویسید
+        </div>
+
+        <h2 class="section-title reveal">
+            مقاله <span>جدید</span> اضافه کنید
+        </h2>
+
+        <p class="section-desc reveal">
+            ایده‌ها، تجربه‌ها و دانش خود را با جامعه نوشتار به اشتراک بگذارید.
+        </p>
+
+
+        <div class="add-form-wrapper reveal">
+
+          <form method="POST"
+      enctype="multipart/form-data"
+      action="#">
+
+    
+
+    <!-- عنوان -->
+    <div class="form-group">
+
+        <label class="form-label">
+            عنوان مقاله *
+        </label>
+
+        <input
+            type="text"
+            name="title"
+            class="form-input"
+            placeholder="عنوانی جذاب و واضح انتخاب کنید..."
+            maxlength="90"
+            required
+        >
+
+    </div>
+
+          
+
+
+   <!-- دسته بندی -->
+<div class="form-group">
+
+    <label class="form-label">
+        دسته‌بندی *
+    </label>
+
+    <select
+        name="category"
+        class="form-select"
+        required>
+
+        <option value="">
+            انتخاب دسته‌بندی...
+        </option>
+
+        <option>داستان</option><option>تجربه شخصی</option><option>فناوری</option>
+
+    </select>
+
+</div>
+
+
+    <!-- متن مقاله -->
+    <div class="form-group">
+
+        <label class="form-label">
+            متن مقاله *
+        </label>
+
+        <textarea
+            name="body"
+            class="form-textarea"
+            placeholder="محتوای کامل مقاله را اینجا بنویسید..."
+            style="min-height:220px"
+            required></textarea>
+
+    </div>
+
+
+    <!-- تصویر -->
+    <div class="form-group">
+
+        <label class="form-label">
+            تصویر شاخص
+        </label>
+
+        <div class="upload-zone">
+
+            <div class="upload-icon">
+                🖼️
+            </div>
+
+            <p class="upload-text">
+                تصویر مقاله را انتخاب کنید
+                <br>
+                <strong>PNG، JPG، WEBP</strong>
+            </p>
+
+            <input
+                type="file"
+                name="image"
+                class="form-input"
+                accept="image/png,image/jpeg,image/webp">
+
+        </div>
+
+    </div>
+
+
+    <!-- دکمه -->
+    <div style="
+        display:flex;
+        gap:1rem;
+        align-items:center;
+        margin-top:0.5rem;
+    ">
+
+        <button
+            type="submit"
+            class="form-submit"
+            style="flex:1">
+
+            🚀 انتشار مقاله
+
+        </button>
+
+    </div>
+
+</form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">نوشتار</div>
+        <p class="footer-brand-desc">نوشتار پلتفرمی برای نویسندگان و خوانندگان ایرانی است. جایی که ایده‌ها زندگی می‌کنند و داستان‌ها به اشتراک گذاشته می‌شوند.</p>
+        <div class="footer-socials" style="margin-top:1.5rem">
+          <div class="footer-social" onclick="showToast('📸 اینستاگرام نوشتار')">📸</div>
+          <div class="footer-social" onclick="showToast('🐦 توییتر نوشتار')">𝕏</div>
+          <div class="footer-social" onclick="showToast('💬 تلگرام نوشتار')">✈️</div>
+          <div class="footer-social" onclick="showToast('💼 لینکدین نوشتار')">in</div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">صفحات</div>
+        <ul class="footer-links">
+          <li><a href="#" onclick="scrollToSection('hero')">خانه</a></li>
+          <li><a href="#" onclick="scrollToSection('articles')">مقالات</a></li>
+          <li><a href="#" onclick="scrollToSection('about')">درباره ما</a></li>
+          <li><a href="#" onclick="scrollToSection('contact')">تماس با ما</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">دسته‌بندی‌ها</div>
+        <ul class="footer-links">
+            
+    <li>
+        <a href="##category">
+            
+        </a>
+    </li>
+
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">پشتیبانی</div>
+        <ul class="footer-links">
+             <li>
+    <a href="#" onclick="showToast('📋 سوالات متداول')">
+        سوالات متداول
+    </a>
+</li>
+
+<li>
+    <a href="#" onclick="showToast('🔒 حریم خصوصی')">
+        حریم خصوصی
+    </a>
+</li>
+
+<li>
+    <a href="#" onclick="showToast('📄 شرایط استفاده')" >
+        شرایط استفاده
+    </a>
+</li>
+          <li><a href="#" onclick="openModal('login')">ورود به حساب</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© ۱۴۰۳ نوشتار — ساخته شده با ❤️ در ایران</div>
+      <div class="footer-copy">تمام حقوق محفوظ است</div>
+    </div>
+  </div>
+</footer>
+
+<!-- SCROLL TOP -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+
+
+
+<!-- LOGIN MODAL -->
+<div class="modal-overlay" id="loginModal">
+    <form method="post" action="#">
+        
+
+        <div class="modal">
+            <button type="button" class="modal-close" onclick="closeModal('login')">×</button>
+
+            <div class="modal-logo">نوشتار</div>
+            <div class="modal-title">خوش برگشتید 👋</div>
+            <div class="modal-sub">برای ادامه وارد حساب خود شوید</div>
+            <div class="social-login">
+                <button type="button" class="social-btn" onclick="showToast('🔗 ورود با گوگل')">
+                    🔵 گوگل
+                </button>
+            </div>
+
+            <div class="modal-divider">
+                <span>یا با ایمیل</span>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">نام کاربری</label>
+                <input
+                    class="form-input"
+                    type="text"
+                    name="username"
+                    id="login_name"
+                    placeholder="نام کاربری..."
+                    required>
+                
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">رمز عبور</label>
+                <div class="password-wrapper">
+                    <input
+                        class="form-input"
+                        type="password"
+                        name="password"
+                        id="loginPass"
+                        placeholder="رمز عبور..."
+                        style="width:390px"
+                        required>
+                    
+
+                    <button type="button"
+                            class="toggle-pw"
+                            onclick="togglePassword('loginPass',this)">
+                        👁
+                    </button>
+                </div>
+            </div>
+
+            <div style="text-align:left;margin-bottom:1.5rem">
+                <a href="#"
+                   style="font-size:0.85rem;color:var(--orange)"
+                   onclick="showToast('📧 لینک بازیابی ارسال شد')">
+                    فراموش کردید؟
+                </a>
+            </div>
+
+            <button type="submit"
+                    class="form-submit"
+                    onclick="return submitLogin()">
+                ورود به حساب ←
+            </button>
+
+            <div class="modal-switch">
+                حساب ندارید؟
+                <a onclick="switchModal('login','register')">
+                    ثبت‌نام کنید
+                </a>
+            </div>
+        </div>
+    </form>
+</div>
+
+<!-- Edit MODAL -->
+<div class="modal-overlay" id="editModal">
+    <form action="#" method="post">
+        
+
+        <div class="modal">
+            <button type="button"
+                    class="modal-close"
+                    onclick="closeModal('edit')">×</button>
+
+            <div class="modal-logo">نوشتار</div>
+            <div class="modal-title">ویرایش اطلاعات</div>
+
+            
+
+            <button type="submit" class="form-submit">
+                ذخیره تغییرات ←
+            </button>
+        </div>
+    </form>
+</div>
+
+<!-- REGISTER MODAL -->
+<div class="modal-overlay" id="registerModal">
+
+    <form method="post" action="#">
+        
+
+        <div class="modal">
+
+            <button
+                type="button"
+                class="modal-close"
+                onclick="closeModal('register')">
+                ×
+            </button>
+
+            <div class="modal-logo">نوشتار</div>
+
+            <div class="modal-title">
+                به خانواده بپیوندید 🎉
+            </div>
+
+            <div class="modal-sub">
+                حساب جدید بسازید و شروع به نوشتن کنید
+            </div>
+
+            <!-- نام و نام خانوادگی -->
+            <div class="form-row">
+
+                <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label">نام</label>
+
+                    <input
+                        class="form-input"
+                        type="text"
+                        name="first_name"
+                        placeholder="نام..."
+                    >
+                </div>
+
+                <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label">نام خانوادگی</label>
+
+                    <input
+                        class="form-input"
+                        type="text"
+                        name="last_name"
+                        placeholder="نام خانوادگی..."
+                    >
+                </div>
+
+            </div>
+
+            <!-- نام کاربری -->
+            <div class="form-group" style="margin-top:1.25rem">
+
+                <label class="form-label">
+                    نام کاربری
+                </label>
+
+                <input
+                    class="form-input"
+                    type="text"
+                    name="username"
+                    placeholder="نام کاربری..."
+                >
+
+            </div>
+
+            <!-- ایمیل -->
+            <div class="form-group" style="margin-top:1.25rem">
+
+                <label class="form-label">
+                    ایمیل
+                </label>
+
+                <input
+                    class="form-input"
+                    type="email"
+                    name="email"
+                    placeholder="email@example.com"
+                >
+
+            </div>
+
+            <!-- رمز عبور -->
+            <div class="form-group">
+
+                <label class="form-label">
+                    رمز عبور
+                </label>
+
+                <div class="password-wrapper">
+
+                    <input
+                        class="form-input"
+                        type="password"
+                        name="password"
+                        placeholder="حداقل ۸ کاراکتر..."
+                        id="regPass"
+                        style="width:100%"
+                        oninput="checkStrength(this.value)"
+                    >
+
+                    <button
+                        type="button"
+                        class="toggle-pw"
+                        onclick="togglePassword('regPass',this)">
+                        👁
+                    </button>
+
+                </div>
+
+                <div class="strength-bar">
+                    <div class="strength-seg" id="s1"></div>
+                    <div class="strength-seg" id="s2"></div>
+                    <div class="strength-seg" id="s3"></div>
+                    <div class="strength-seg" id="s4"></div>
+                </div>
+
+                <div class="strength-text" id="strengthText">
+                    قدرت رمز عبور
+                </div>
+
+            </div>
+
+            <!-- قوانین -->
+            <div
+                class="checkbox-row"
+                style="margin-bottom:1.5rem">
+
+                <input
+                    type="checkbox"
+                    id="agreeTerms"
+                    required
+                >
+
+                <label for="agreeTerms">
+                    با
+                    <a href="#">
+                        شرایط استفاده
+                    </a>
+                    و
+                    <a href="#">
+                        حریم خصوصی
+                    </a>
+                    موافقم
+                </label>
+
+            </div>
+
+            <!-- ثبت نام -->
+            <button
+                type="submit"
+                class="form-submit">
+                ساخت حساب رایگان 🚀
+            </button>
+
+            <!-- رفتن به Login -->
+            <div class="modal-switch">
+                قبلاً ثبت‌نام کرده‌اید؟
+                <a onclick="switchModal('register','login')">
+                    وارد شوید
+                </a>
+            </div>
+
+        </div>
+
+    </form>
+
+</div>
+
+ <script src="JS/JS.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    
+        showToast("");
+    
+});
+</script>
+
+</body>
+</html>

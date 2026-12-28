@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<link rel="stylesheet" href="css/font.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/style.css">
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>خانه‌آرا | دکوراسیون داخلی</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="csrf" content="">
+
+
+
+</head>
+<body>
+<header><div id="prog"></div><div class="wrap">
+<a class="logo" href="#" style="color:inherit;text-decoration:none">خانه‌آرا</a>
+<nav><a href="##planner">پیشنهاد پک</a><a href="##packs">پک‌ها</a><a href="##products">محصولات</a><a href="##sellers">فروشندگان</a></nav>
+<button class="ico-btn header-sp" id="openWish" aria-label="علاقه‌مندی‌ها"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.500-7 10-7 10z"/></svg><span class="badge" id="wc">0</span></button>
+<button class="ico-btn" id="openCart" aria-label="سبد خرید"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 016 0"/></svg><span class="badge" id="cc">0</span></button>
+
+<a class="btn login" id="loginBtn"
+   href="#?next=">
+   ورود / ثبت‌نام
+</a>
+
+</div></header>
+
+
+
+
+
+
+<main class="wrap">
+<div class="hero">
+<div><h1 id="h1">خانه‌ای که شبیه خودتان است</h1><p>سبک، فضا، رنگ و بودجه‌تان را بگویید تا پکی از محصولات هماهنگ و آماده‌ی خرید برایتان کنار هم بچینیم.</p>
+<a class="btn" href="#planner">پک مناسب من را پیدا کن</a></div>
+<div class="hero-art" aria-hidden="true"><i class="sun"></i><svg class="main" viewBox="0 0 64 64"><use href="#i-sofa"/></svg><span class="fl f1"><svg viewBox="0 0 64 64"><use href="#i-lamp"/></svg></span><span class="fl f2"><svg viewBox="0 0 64 64"><use href="#i-plant"/></svg></span><span class="fl f3"><svg viewBox="0 0 64 64"><use href="#i-vase"/></svg></span></div>
+</div>
+
+<section id="planner" style="padding-top:24px">
+<div class="sec-head"><div><h2>پیشنهاد پک متناسب با سلیقه شما</h2><p>گزینه‌ها را انتخاب کنید و دکمه نمایش پیشنهادها را بزنید.</p></div></div>
+<div class="planner">
+<div><h4>سبک دکوراسیون</h4><div class="chips">
+<a class="chip" data-planner-link data-planner-key="style" data-planner-value="modern" href="#" aria-pressed="false">مدرن</a><a class="chip" data-planner-link data-planner-key="style" data-planner-value="classic" href="#" aria-pressed="false">کلاسیک</a><a class="chip" data-planner-link data-planner-key="style" data-planner-value="minimal" href="#" aria-pressed="false">مینیمال</a>
+
+</div></div>
+<div><h4>فضای مورد نظر</h4><div class="chips">
+<a class="chip" data-planner-link data-planner-key="room" data-planner-value="living" href="#">پذیرایی</a><a class="chip" data-planner-link data-planner-key="room" data-planner-value="bedroom" href="#">اتاق خواب</a><a class="chip" data-planner-link data-planner-key="room" data-planner-value="kitchen" href="#">آشپزخانه</a>
+
+</div></div>
+<div><h4>رنگ‌های مورد علاقه</h4><div class="chips">
+<a class="chip" data-planner-link data-planner-key="color" data-planner-value="cream" href="#"><span class="sw" style="background:#e8ddc8"></span>کرم</a><a class="chip" data-planner-link data-planner-key="color" data-planner-value="green" href="#"><span class="sw" style="background:#6f8069"></span>سبز</a><a class="chip" data-planner-link data-planner-key="color" data-planner-value="gray" href="#"><span class="sw" style="background:#929292"></span>طوسی</a>
+</div></div>
+<div class="budget"><h4>بودجه خرید</h4><output id="budgetValue"> تومان</output>
+<form method="get" data-planner-form>
+
+
+
+
+<input type="range" name="budget" min="100000000" max="5000000000" step="10000000" value="" aria-label="بودجه">
+<button class="btn" type="submit" style="margin-top:12px">نمایش پیشنهادها</button>
+</form>
+</div>
+</div>
+<div class="results" id="plannerResults"><p class="note">برای مشاهده پیشنهادهای متناسب، سبک و فضای مورد نظر را انتخاب کنید.</p></div>
+</section>
+
+<section id="packs">
+<div class="sec-head"><div><h2>پک‌های دکوراسیون</h2><p>مجموعه‌های هماهنگ با تخفیف خرید یکجا</p></div></div>
+<div class="rail packs" id="packRail">
+<article class="card pack">
+<div class="tiles">
+<div class="tile"><svg viewBox="0 0 64 64"><use href="#i-sofa"/></svg></div><div class="tile"><svg viewBox="0 0 64 64"><use href="#i-lamp"/></svg></div><div class="tile"><svg viewBox="0 0 64 64"><use href="#i-plant"/></svg></div>
+</div>
+<div class="body"><h3>پک نشیمن مدرن</h3><div class="meta">مدرن · پذیرایی · ۳ قلم</div>
+<div class="price">۱۲۵,۰۰۰,۰۰۰ <small>تومان</small> <small style="text-decoration:line-through;margin-inline-start:6px">۱۴۵,۰۰۰,۰۰۰</small></div>
+<div class="row"><button class="add" type="button">افزودن پک</button></div>
+<details><summary class="link">جزئیات پک</summary>
+<div class="li"><div class="mini">🛋️</div><div class="grow"><div>مبل راحتی مدرن</div><div class="meta">گالری خانه‌آرا · تهران</div></div><div>۸۵,۰۰۰,۰۰۰</div></div>
+<div class="meta" style="padding-top:12px;display:flex;justify-content:space-between"><span>جمع قیمت تکی</span><span>۱۴۵,۰۰۰,۰۰۰ تومان</span></div>
+<div class="meta" style="display:flex;justify-content:space-between"><span>تخفیف پک (۱۴٪)</span><span>۲۰,۰۰۰,۰۰۰ تومان</span></div>
+<div class="tot"><span>قیمت کل پک</span><span>۱۲۵,۰۰۰,۰۰۰ تومان</span></div>
+</details>
+</div></article>
+</div><div class="arrows" data-rail="packRail"><button type="button" aria-label="قبلی">‹</button><button type="button" aria-label="بعدی">›</button></div>
+</section>
+
+<section id="products">
+<div class="sec-head"><div><h2>محصولات</h2><p>بر اساس دسته‌بندی ببینید</p></div></div>
+<div class="chips" style="margin-bottom:18px">
+<a class="chip"
+   data-planner-link
+   data-planner-key="cat"
+   data-planner-value=""
+   href="?">
+   همه
+</a>
+
+</div>
+<div class="rail" id="prodRail"><article class="card"><div class="tile" style="background:#e8e1d6"><svg viewBox="0 0 64 64"><use href="#i-sofa"/></svg><button class="heart" aria-label="علاقه‌مندی">♡</button></div><div class="body"><h3>مبل راحتی مدرن</h3><div class="meta">مدرن · پذیرایی</div><div class="meta">فروشنده: <a class="link" href="#sellers">گالری خانه‌آرا</a></div><div class="price">۸۵,۰۰۰,۰۰۰ <small>تومان</small></div><div class="row"><button class="add">افزودن به سبد</button></div></div></article><article class="card"><div class="tile" style="background:#e4e9df"><svg viewBox="0 0 64 64"><use href="#i-lamp"/></svg><button class="heart" aria-label="علاقه‌مندی">♡</button></div><div class="body"><h3>آباژور ایستاده</h3><div class="meta">مینیمال · پذیرایی</div><div class="meta">فروشنده: <a class="link" href="#sellers">گالری نور</a></div><div class="price">۶,۸۰۰,۰۰۰ <small>تومان</small></div><div class="row"><button class="add">افزودن به سبد</button></div></div></article><article class="card"><div class="tile" style="background:#e8e4ed"><svg viewBox="0 0 64 64"><use href="#i-plant"/></svg><button class="heart" aria-label="علاقه‌مندی">♡</button></div><div class="body"><h3>گلدان دکوراتیو</h3><div class="meta">مدرن · پذیرایی</div><div class="meta">فروشنده: <a class="link" href="#sellers">خانه سبز</a></div><div class="price">۲,۴۰۰,۰۰۰ <small>تومان</small></div><div class="row"><button class="add">افزودن به سبد</button></div></div></article></div><div class="arrows" data-rail="prodRail"><button type="button" aria-label="قبلی">‹</button><button type="button" aria-label="بعدی">›</button></div>
+</section>
+
+<section id="sellers">
+<div class="sec-head"><div><h2>فروشندگان</h2><p>تولیدکنندگان و گالری‌های همکار ما</p></div></div>
+<div class="rail" id="sellerRail"><article class="card seller"><div class="av">خ</div><h3>گالری خانه‌آرا</h3><div class="meta">تهران</div><div class="stats"><span>★ ۴.۹</span><span>۲۴ محصول</span></div><div class="meta">زمان ارسال: ۳ تا ۵ روز</div></article><article class="card seller"><div class="av">ن</div><h3>گالری نور</h3><div class="meta">اصفهان</div><div class="stats"><span>★ ۴.۸</span><span>۱۸ محصول</span></div><div class="meta">زمان ارسال: ۲ تا ۴ روز</div></article></div><div class="arrows" data-rail="sellerRail"><button type="button" aria-label="قبلی">‹</button><button type="button" aria-label="بعدی">›</button></div>
+</section>
+</main>
+
+
+
+
+
+<footer><div class="wrap">خانه‌آرا — فروش و خدمات دکوراسیون داخلی</div></footer>
+
+
+<div class="toast" id="toast" role="status"></div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="سبد و علاقه‌مندی‌ها">
+<div class="tabs"><button class="chip" id="tCart" aria-pressed="true">سبد خرید</button><button class="chip" id="tWish" aria-pressed="false">علاقه‌مندی‌ها</button><button class="ico-btn" id="close" style="margin-inline-start:auto" aria-label="بستن">✕</button></div>
+<div class="dl" id="dl"></div><div id="dfoot"></div>
+</aside>
+<svg width="0" height="0" style="position:absolute"><defs>
+<g id="i-sofa"><rect x="10" y="28" width="44" height="16" rx="5"/><path d="M14 28v-8a4 4 0 014-4h28a4 4 0 014 4v8M16 44v6M48 44v6"/></g>
+<g id="i-lamp"><path d="M22 14h20l6 18H16zM32 32v18M24 50h16"/></g>
+<g id="i-vase"><path d="M26 12h12M28 12c0 8-10 10-10 24a14 14 0 0028 0c0-14-10-16-10-24"/></g>
+<g id="i-rug"><rect x="8" y="22" width="48" height="22" rx="3"/><path d="M14 28h36M14 38h36"/></g>
+<g id="i-chair"><path d="M22 12h20v20H22zM20 32h24M24 32v20M40 32v20"/></g>
+<g id="i-table"><path d="M10 26h44M16 26v24M48 26v24M22 26v8M42 26v8"/></g>
+<g id="i-mirror"><ellipse cx="32" cy="28" rx="14" ry="18"/><path d="M32 46v8M24 54h16"/></g>
+<g id="i-plant"><path d="M24 40h16l-2 14H26zM32 40V22M32 30c-8 0-12-6-12-12 8 0 12 4 12 12zM32 26c6 0 10-4 10-10-6 0-10 4-10 10z"/></g>
+</defs></svg>
+<footer class="site-footer">
+  <div class="f-wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <div class="f-logo">خانه‌آرا</div>
+        <p class="f-about">فروش و خدمات دکوراسیون داخلی؛ خانه‌ای که شبیه خودتان است.</p>
+      </div>
+      <nav aria-label="راهنما">
+        <h4>راهنما</h4>
+        <ul>
+          <li><a href="#">سوالات متداول</a></li>
+          <li><a href="#">تماس با ما</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="شرکت">
+        <h4>خانه‌آرا</h4>
+        <ul>
+          <li><a href="#">درباره ما</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="قوانین">
+        <h4>قوانین</h4>
+        <ul>
+          <li><a href="#">حریم خصوصی</a></li>
+          <li><a href="#">شرایط استفاده</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="f-bottom">
+      <span>© ۱۴۰۵ خانه‌آرا. همه حقوق محفوظ است.</span>
+      <button class="f-top" type="button" aria-label="بازگشت به بالا" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+    </div>
+  </div>
+</footer>
+
+<script id="state" type="application/json">{"cart":[],"wish":[]}</script>
+<script src="js/app.js"></script>
+<script src="js/home.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
