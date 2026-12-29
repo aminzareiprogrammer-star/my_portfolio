@@ -169,3 +169,7 @@ STORAGES = {
 MEDIA_URL = os.environ.get('MEDIA_URL', '/media/')
 
 MEDIA_ROOT = BASE_DIR / 'media'
+
+
+
+WHITENOISE_USE_FINDERS = True
